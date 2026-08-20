@@ -1,0 +1,10 @@
+import numpy as np
+print("NumPy Version:", np.__version__)
+arr_1d=np.array([1,2,3,4,5]); arr_2d=np.array([[1,2,3],[4,5,6]]); arr_0d=np.array(42); arr_ones=np.ones((3,3))
+print("1D:",arr_1d); print("2D:",arr_2d); print("0D:",arr_0d); print("Ones:",arr_ones)
+print("Index:",arr_1d[2]); print("2D index:",arr_2d[1,2]); print("Slice:",arr_1d[1:4]); print("Row slice:",arr_2d[1,:])
+a=np.array([10,20,30]); b=np.array([1,2,3])
+print("Addition:",a+b); print("Subtraction:",a-b); print("Multiplication:",a*b); print("Division:",a/b); print("Scalar:",a*2)
+print("Sum:",a.sum()); print("Mean:",a.mean()); print("Std:",a.std()); print("Comparison:",a>b); print("Mask:",a[a>15]); print("Fancy:",a[[0,2]])
+print("Reshaped:",arr_1d.reshape(5,1))
+structured=np.array([(25,90.5),(30,85.2)],dtype=[("age","i4"),("score","f4")]); print("Structured:",structured)

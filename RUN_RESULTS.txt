@@ -1,0 +1,168 @@
+Program 1: PASS
+STDOUT:
+numpy: 2.3.5
+scipy: 1.17.0
+jupyter: installed
+statsmodels: 0.14.6
+pandas: 2.2.3
+matplotlib: 3.10.8
+seaborn: 0.13.2
+plotly: 6.5.2
+bokeh: 3.8.2
+
+STDERR:
+
+
+Program 2: FAIL
+STDOUT:
+
+STDERR:
+  File "/mnt/data/DAV-Lab-16-Programs/2/program.py", line 8
+    print('1D:',arr_1d); print('2D:
+                               ^
+SyntaxError: unterminated string literal (detected at line 8)
+
+
+Program 3: FAIL
+STDOUT:
+
+STDERR:
+  File "/mnt/data/DAV-Lab-16-Programs/3/program.py", line 7
+    print('First 5 rows:
+          ^
+SyntaxError: unterminated string literal (detected at line 7)
+
+
+Program 4: FAIL
+STDOUT:
+
+STDERR:
+  File "/mnt/data/DAV-Lab-16-Programs/4/program.py", line 7
+    print('CSV:
+          ^
+SyntaxError: unterminated string literal (detected at line 7)
+
+
+Program 5: PASS
+STDOUT:
+8
+min             4.300000          2.000000           1.000000          0.100000
+25%             5.100000          2.800000           1.600000          0.300000
+50%             5.800000          3.000000           4.350000          1.300000
+75%             6.400000          3.300000           5.100000          1.800000
+max             7.900000          4.400000           6.900000          2.500000
+species
+setosa        50
+versicolor    50
+virginica     50
+Name: count, dtype: int64
+Plots saved.
+
+STDERR:
+
+
+Program 6: FAIL
+STDOUT:
+
+STDERR:
+  File "/mnt/data/DAV-Lab-16-Programs/6/program.py", line 14
+    print('UCI Diabetes:
+          ^
+SyntaxError: unterminated string literal (detected at line 14)
+
+
+Program 7: PASS
+STDOUT:
+Linear R2: 0.003229239466589595
+Linear R2: 0.006834586044004665
+Logistic Accuracy: 0.575
+Logistic Accuracy: 0.625
+
+STDERR:
+
+
+Program 8: PASS
+STDOUT:
+UCI R2: -0.0356
+Pima R2: -0.0841
+
+STDERR:
+
+
+Program 9: PASS
+STDOUT:
+an    119.165000      72.660000  31.565750
+median  118.000000      72.000000  31.875000
+var     876.158568     121.481809  40.707114
+std      29.599976      11.021879   6.380213
+Skewness: {'Glucose': 0.07520046055052161, 'BloodPressure': 0.0017541896612284617, 'BMI': -0.3122807019306587}
+Kurtosis: {'Glucose': -0.19673467666751465, 'BloodPressure': -0.051567498332727446, 'BMI': -0.11086051431743771}
+Comparison complete. R2/accuracy should be computed from Programs 7 and 8 rather than hard-coded.
+
+STDERR:
+
+
+Program 10: FAIL
+STDOUT:
+
+STDERR:
+rn/distributions.py", line 175, in _artist_kws
+    kws.setdefault("facecolor", to_rgba(color, alpha))
+                                ~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/matplotlib/colors.py", line 317, in to_rgba
+    rgba = _to_rgba_no_colorcycle(c, alpha)
+  File "/opt/pyvenv/lib/python3.13/site-packages/matplotlib/colors.py", line 401, in _to_rgba_no_colorcycle
+    raise ValueError(f"Invalid RGBA argument: {orig_c!r}")
+ValueError: Invalid RGBA argument: None
+
+
+Program 11: PASS
+STDOUT:
+Z-Statistic: 12.9295
+P-Value: 0.0000
+Reject H0
+
+STDERR:
+
+
+Program 12: PASS
+STDOUT:
+Glucose: t=1.7348, p=0.0836
+BloodPressure: t=-0.3646, p=0.7156
+BMI: t=0.4237, p=0.6720
+
+STDERR:
+
+
+Program 13: PASS
+STDOUT:
+Glucose: F=3.0095, p=0.0835
+BloodPressure: F=0.1330, p=0.7156
+BMI: F=0.1795, p=0.6720
+
+STDERR:
+
+
+Program 14: PASS
+STDOUT:
+UCI R2=-0.0307, MSE=114.9559, MAE=8.7444
+Pima R2=-0.0508, MSE=95.8852, MAE=8.2096
+
+STDERR:
+
+
+Program 15: PASS
+STDOUT:
+UCI Accuracy=0.5750, Precision=0.5946, Recall=0.9167, F1=0.7213
+Pima Accuracy=0.6250, Precision=0.6250, Recall=1.0000, F1=0.7692
+
+STDERR:
+
+
+Program 16: PASS
+STDOUT:
+Forecast first 10 values: [116.41119766327309, 116.10969669126537, 115.31371497071024, 115.76578305126058, 115.63350591162967, 115.69290953744188, 115.66925590090874, 115.655708906144, 115.67673891513917, 115.66672329838065]
+Time-series plots saved.
+
+STDERR:
+
